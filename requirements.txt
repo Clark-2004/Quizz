@@ -1,0 +1,4 @@
+# Programming Language Quiz Game Requirements
+# Python 3.6+
+# Tkinter is included with Python standard library
+Pillow>=9.0.0
